@@ -43,7 +43,7 @@
             this.cbCategory = new System.Windows.Forms.ComboBox();
             this.dtPickerMfgDate = new System.Windows.Forms.DateTimePicker();
             this.dtPickerExpDate = new System.Windows.Forms.DateTimePicker();
-            this.richTxtDesription = new System.Windows.Forms.RichTextBox();
+            this.richTxtDescription = new System.Windows.Forms.RichTextBox();
             this.gridViewProductList = new System.Windows.Forms.DataGridView();
             this.btnAddProduct = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.gridViewProductList)).BeginInit();
@@ -183,13 +183,13 @@
             this.dtPickerExpDate.Size = new System.Drawing.Size(200, 20);
             this.dtPickerExpDate.TabIndex = 13;
             // 
-            // richTxtDesription
+            // richTxtDescription
             // 
-            this.richTxtDesription.Location = new System.Drawing.Point(316, 104);
-            this.richTxtDesription.Name = "richTxtDesription";
-            this.richTxtDesription.Size = new System.Drawing.Size(182, 177);
-            this.richTxtDesription.TabIndex = 14;
-            this.richTxtDesription.Text = "";
+            this.richTxtDescription.Location = new System.Drawing.Point(316, 104);
+            this.richTxtDescription.Name = "richTxtDescription";
+            this.richTxtDescription.Size = new System.Drawing.Size(182, 177);
+            this.richTxtDescription.TabIndex = 14;
+            this.richTxtDescription.Text = "";
             // 
             // gridViewProductList
             // 
@@ -207,6 +207,7 @@
             this.btnAddProduct.TabIndex = 16;
             this.btnAddProduct.Text = "Add Product";
             this.btnAddProduct.UseVisualStyleBackColor = true;
+            this.btnAddProduct.Click += new System.EventHandler(this.btnAddProduct_Click);
             // 
             // Form1
             // 
@@ -217,7 +218,7 @@
             this.ClientSize = new System.Drawing.Size(532, 450);
             this.Controls.Add(this.btnAddProduct);
             this.Controls.Add(this.gridViewProductList);
-            this.Controls.Add(this.richTxtDesription);
+            this.Controls.Add(this.richTxtDescription);
             this.Controls.Add(this.dtPickerExpDate);
             this.Controls.Add(this.dtPickerMfgDate);
             this.Controls.Add(this.cbCategory);
@@ -234,6 +235,7 @@
             this.Controls.Add(this.label1);
             this.Name = "Form1";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.gridViewProductList)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -256,7 +258,7 @@
         private System.Windows.Forms.ComboBox cbCategory;
         private System.Windows.Forms.DateTimePicker dtPickerMfgDate;
         private System.Windows.Forms.DateTimePicker dtPickerExpDate;
-        private System.Windows.Forms.RichTextBox richTxtDesription;
+        private System.Windows.Forms.RichTextBox richTxtDescription;
         private System.Windows.Forms.DataGridView gridViewProductList;
         private System.Windows.Forms.Button btnAddProduct;
     }
