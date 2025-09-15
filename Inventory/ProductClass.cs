@@ -6,6 +6,20 @@ using System.Threading.Tasks;
 
 namespace Inventory
 {
+    public class NumberFormatException : Exception
+    {
+        public NumberFormatException(string varName) : base($"{varName} must be a valid number.") { }
+    }
+
+    public class StringFormatException : Exception
+    {
+        public StringFormatException(string varName) : base($"{varName} cannot contain numbers or symbols.") { }
+    }
+
+    public class CurrencyFormatException : Exception
+    {
+        public CurrencyFormatException(string varName) : base($"{varName} must be a valid currency value.") { }
+    }
     class ProductClass
     {
         private int _Quantity;
